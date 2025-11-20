@@ -1,0 +1,88 @@
+{
+    "kaccha": [
+        {
+            "in_time": "2025-11-19 23:25:06",
+            "out_time": "2025-11-19 23:25:13",
+            "duration_seconds": 7,
+            "image": "saved_images/kaccha.jpg"
+        }
+    ],
+    "kapiko": [
+        {
+            "in_time": "2025-11-19 23:25:26",
+            "out_time": "2025-11-19 23:25:35",
+            "duration_seconds": 9,
+            "image": "saved_images/kapiko.jpg"
+        }
+    ],
+    "kachaa_pop": [
+        {
+            "in_time": "2025-11-19 23:25:37",
+            "out_time": "2025-11-19 23:25:48",
+            "duration_seconds": 11,
+            "image": "saved_images/kachaa_pop.jpg"
+        },
+        {
+            "in_time": "2025-11-19 23:43:12",
+            "out_time": "2025-11-19 23:43:20",
+            "duration_seconds": 8,
+            "image": "saved_images/kachaa_pop.jpg"
+        },
+        {
+            "in_time": "2025-11-20 14:07:34",
+            "out_time": "2025-11-20 14:07:40",
+            "duration_seconds": 6,
+            "image": "saved_images/kachaa_pop.jpg"
+        }
+    ],
+    "melody": [
+        {
+            "in_time": "2025-11-19 23:26:11",
+            "out_time": "2025-11-19 23:26:24",
+            "duration_seconds": 13,
+            "image": "saved_images/melody.jpg"
+        }
+    ],
+    "orange_pop": [
+        {
+            "in_time": "2025-11-19 23:43:16",
+            "out_time": "2025-11-19 23:43:30",
+            "duration_seconds": 14,
+            "image": "saved_images/orange_pop.jpg"
+        },
+        {
+            "in_time": "2025-11-20 14:08:06",
+            "out_time": "2025-11-20 14:08:13",
+            "duration_seconds": 7,
+            "image": "saved_images/orange_pop.jpg"
+        }
+    ],
+    "mixed_pop": [
+        {
+            "in_time": "2025-11-20 14:07:40",
+            "out_time": "2025-11-20 14:07:46",
+            "duration_seconds": 6,
+            "image": "saved_images/mixed_pop.jpg"
+        },
+        {
+            "in_time": "2025-11-20 14:08:07",
+            "out_time": "2025-11-20 14:08:19",
+            "duration_seconds": 12,
+            "image": "saved_images/mixed_pop.jpg"
+        },
+        {
+            "in_time": "2025-11-20 14:09:24",
+            "out_time": "2025-11-20 14:09:33",
+            "duration_seconds": 9,
+            "image": "saved_images/mixed_pop.jpg"
+        }
+    ],
+    "halls_yellow": [
+        {
+            "in_time": "2025-11-20 14:09:36",
+            "out_time": "2025-11-20 14:09:41",
+            "duration_seconds": 5,
+            "image": "saved_images/halls_yellow.jpg"
+        }
+    ]
+}
